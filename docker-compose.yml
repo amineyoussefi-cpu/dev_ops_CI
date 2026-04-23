@@ -1,0 +1,19 @@
+services:
+
+  web:
+
+    build: .
+
+    ports:
+
+      - "8000:8000"
+
+    volumes:
+
+      - .:/app
+
+    working_dir: /app/lab-devops
+
+    environment:
+
+      - DEBUG=1
